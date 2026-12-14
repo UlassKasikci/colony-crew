@@ -1,0 +1,28 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+*.csproj
+*.sln
+*.pidb
+*.userprefs
+*.app
+*_BurstDebugInformation_DoNotShip/
+.vs/
+.idea/
+.DS_Store
+
+# Large CC0 photoscans from Poly Haven (download separately, see README)
+/Assets/Resources/M/P/
+/Assets/Resources/M/P.meta
+/Assets/Generated/
+/Assets/Generated.meta
+/Assets/Art/Ground/
+/Assets/Art/Ground.meta
+/Backup_URP/
+/ModelReport.txt
